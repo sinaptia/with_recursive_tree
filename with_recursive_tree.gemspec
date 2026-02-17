@@ -3,6 +3,7 @@ require_relative "lib/with_recursive_tree/version"
 Gem::Specification.new do |spec|
   spec.name = "with_recursive_tree"
   spec.version = WithRecursiveTree::VERSION
+  spec.license = "MIT"
   spec.authors = ["Patricio Mac Adden"]
   spec.email = ["patriciomacadden@gmail.com"]
   spec.homepage = "https://github.com/sinaptia/with_recursive_tree"
