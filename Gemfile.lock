@@ -88,7 +88,8 @@ GEM
     parser (3.3.7.1)
       ast (~> 2.4.1)
       racc
-    pg (1.5.9)
+    pg (1.6.3-aarch64-linux)
+    pg (1.6.3-x86_64-linux)
     psych (5.2.2)
       date
       stringio
